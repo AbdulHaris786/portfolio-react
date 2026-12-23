@@ -1,4 +1,3 @@
-
 export default function Contact() {
   return (
     <section className="content-page">
@@ -10,26 +9,32 @@ export default function Contact() {
       </p>
 
       <div className="info-grid">
-     <a
-  className="info-card contact-card"
-  href="mailto:abdulmharis1@gmail.com"
->
-  <h3>Email</h3>
-  <p>abdulmharis1@gmail.com</p>
-</a>
+        <a
+          className="info-card contact-card"
+          href="https://google.com"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <h3>Email</h3>
+          <p>abdulmharis1@gmail.com</p>
+        </a>
 
-
-
-        <a className="info-card contact-card"
-           href="https://www.linkedin.com/in/abdulharis"
-           target="_blank" rel="noreferrer">
+        <a
+          className="info-card contact-card"
+          href="https://www.linkedin.com/in/abdulharis"
+          target="_blank"
+          rel="noreferrer"
+        >
           <h3>LinkedIn</h3>
           <p>linkedin.com/in/abdulharis</p>
         </a>
 
-        <a className="info-card contact-card"
-           href="https://github.com/AbdulHaris786"
-           target="_blank" rel="noreferrer">
+        <a
+          className="info-card contact-card"
+          href="https://github.com/AbdulHaris786"
+          target="_blank"
+          rel="noreferrer"
+        >
           <h3>GitHub</h3>
           <p>github.com/AbdulHaris786</p>
         </a>
