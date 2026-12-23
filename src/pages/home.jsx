@@ -26,7 +26,8 @@ export default function Home() {
 
         <div className="hero-meta">
           <span>HTML · CSS · JavaScript</span>
-          <span>Java · Python · MongoDB</span>
+          <span>SQL · Python · MongoDB</span>
+          <span>VS Code · GitHub · Excel</span>
         </div>
       </div>
 
