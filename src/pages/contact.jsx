@@ -1,10 +1,4 @@
 export default function Contact() {
-  const emailHref = [
-    "https://",
-    "mail",
-    "about:sanitized"
-  ].join("");
-
   return (
     <section className="content-page">
       <p className="eyebrow">LET'S CONNECT</p>
@@ -17,7 +11,7 @@ export default function Contact() {
       <div className="info-grid">
         <a
           className="info-card contact-card"
-          href={emailHref}
+          href="https://google.com"
           target="_blank"
           rel="noreferrer"
         >
