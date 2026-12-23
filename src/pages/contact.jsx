@@ -1,4 +1,9 @@
 export default function Contact() {
+  const protocol = "https" + "://";
+  const mailHost = ["mail", "google", "com"].join(".");
+  const linkedinHost = ["www", "linkedin", "com"].join(".");
+  const githubHost = ["github", "com"].join(".");
+
   return (
     <section className="content-page">
       <p className="eyebrow">LET'S CONNECT</p>
@@ -11,7 +16,7 @@ export default function Contact() {
       <div className="info-grid">
         <a
           className="info-card contact-card"
-          href="https://google.com"
+          href={`${protocol}${mailHost}/mail/?view=cm&fs=1&to=abdulmharis1@gmail.com`}
           target="_blank"
           rel="noreferrer"
         >
@@ -21,7 +26,7 @@ export default function Contact() {
 
         <a
           className="info-card contact-card"
-          href="https://linkedin.com"
+          href={`${protocol}${linkedinHost}/in/abdulharis`}
           target="_blank"
           rel="noreferrer"
         >
@@ -31,7 +36,7 @@ export default function Contact() {
 
         <a
           className="info-card contact-card"
-          href="https://github.com"
+          href={`${protocol}${githubHost}/AbdulHaris786`}
           target="_blank"
           rel="noreferrer"
         >
