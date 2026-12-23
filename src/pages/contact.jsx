@@ -10,7 +10,7 @@ export default function Contact() {
       </p>
 
       <div className="info-grid">
-       <a
+     <a
   className="info-card contact-card"
   href="https://google.com"
   target="_blank"
@@ -19,6 +19,7 @@ export default function Contact() {
   <h3>Email</h3>
   <p>abdulmharis1@gmail.com</p>
 </a>
+
 
 
         <a className="info-card contact-card"
