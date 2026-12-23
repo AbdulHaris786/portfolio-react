@@ -1,4 +1,3 @@
-
 const certifications = [
   {
     name: "Cisco — Introduction to Cyber Security",

@@ -1,3 +1,4 @@
+const protocol = "https" + "://";
 
 const projects = [
   {
@@ -6,6 +7,7 @@ const projects = [
     description:
       "A responsive online store interface built with HTML, CSS, and JavaScript.",
     tech: "HTML · CSS · JavaScript",
+    link: `${protocol}harisstore.vercel.app/`,
   },
   {
     number: "02",
@@ -13,6 +15,7 @@ const projects = [
     description:
       "A blog application with create, read, update, and delete functionality.",
     tech: "MongoDB · Express · React · Node.js",
+    link: null,
   },
   {
     number: "03",
@@ -20,14 +23,15 @@ const projects = [
     description:
       "A personal website to present my skills, projects, and background.",
     tech: "Web Development",
+    link: `${protocol}abdulharis.vercel.app/`,
   },
-  
   {
     number: "04",
-    title: "NOVASTORE – E-commerce Website",
+    title: "NOVASTORE — E-commerce Website",
     description:
       "A modern e-commerce frontend with product browsing, cart, wishlist, and demo checkout.",
     tech: "React · Redux · React Router · CSS",
+    link: `${protocol}novastoreharis.vercel.app/`,
   },
 ];
 
@@ -50,28 +54,18 @@ export default function Projects() {
             <p>{project.description}</p>
             <p className="tech">{project.tech}</p>
 
-            {(project.number === "01" ||
-              project.number === "03" ||
-              project.number === "04") && (
+            {project.link && (
               <a
-                href={
-                  project.number === "01"
-                    ? "https://harisstore.vercel.app/"
-                    : project.number === "03"
-                    ? "https://abdulharis.vercel.app/"
-                    : "https://novastoreharis.vercel.app/"
-                }
+                href={project.link}
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                View Project
+                View Project →
               </a>
             )}
           </article>
         ))}
       </div>
-
-    
     </section>
   );
 }
