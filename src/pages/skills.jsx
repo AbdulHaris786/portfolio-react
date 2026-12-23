@@ -6,7 +6,7 @@ const groups = [
   },
   {
     title: "Programming",
-    items: ["Java (Basics)", "Python (Basics)"],
+    items: ["Python (Basics)"],
   },
   {
     title: "Database",
@@ -14,7 +14,7 @@ const groups = [
   },
   {
     title: "Tools & Version Control",
-    items: ["VS Code", "Git", "GitHub"],
+    items: ["VS Code", "Git", "GitHub", "Excel",],
   },
   {
     title: "Professional Skills",
