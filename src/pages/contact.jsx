@@ -12,9 +12,7 @@ export default function Contact() {
       <div className="info-grid">
      <a
   className="info-card contact-card"
-  href="https://google.com"
-  target="_blank"
-  rel="noopener noreferrer"
+  href="mailto:abdulmharis1@gmail.com"
 >
   <h3>Email</h3>
   <p>abdulmharis1@gmail.com</p>
